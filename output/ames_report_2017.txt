@@ -1,0 +1,43 @@
+GLOBAL DEVELOPMENT SCORECARD
+Population, Life Expectancy and Economic Development
+Source: supplied World Bank WDI Excel workbook
+Selected year: 2017
+
+DESCRIPTIVE STATISTICS
+                       Count          Mean       Median      Variance  Standard deviation    Minimum          Q1            Q3       Maximum           IQR  Outlier count
+Variable                                                                                                                                                                 
+population               217  3.497886e+07  6316231.000  1.883199e+16        1.372297e+08  10869.000  756669.000  2.412860e+07  1.396215e+09  2.337193e+07             23
+population_growth_pct    217  1.131000e+00        1.169  2.186000e+00        1.478000e+00     -5.272       0.202  2.192000e+00  5.436000e+00  1.989000e+00              3
+life_expectancy          217  7.249700e+01       74.026  6.740400e+01        8.210000e+00     35.351      66.816  7.861500e+01  8.587800e+01  1.179900e+01              2
+gdp_per_capita           211  1.808026e+04     6548.037  6.842720e+08        2.615859e+04    246.061    2422.719  2.361618e+04  1.708194e+05  2.119347e+04             17
+
+TOP 10 SCORECARD COUNTRIES
+ rank              country  development_health_index
+    1               Monaco                     99.39
+    2        Liechtenstein                     95.27
+    3          Switzerland                     92.06
+    4              Ireland                     90.35
+    5               Norway                     90.02
+    6 Hong Kong SAR, China                     88.77
+    7               Sweden                     88.75
+    8        Faroe Islands                     88.69
+    9               Canada                     87.83
+   10           Luxembourg                     87.67
+
+INDIA GDP-PER-CAPITA COMPARISON
+Year: 2017
+India rank: 166 of 211 countries/economies with data
+India GDP per capita (current US$): 1950.10
+All-country median GDP per capita (current US$): 6548.04
+This is a descriptive ranking using current US dollars, not total GDP or an official development classification.
+
+
+INSIGHTS
+- GDP per capita and life expectancy correlation: 0.62. This is an association, not proof of cause.
+- Life expectancy spans 35.4 years in South Sudan to 85.9 years in Monaco.
+- The exploratory scorecard leader for this year is Monaco.
+- The workbook contains total population, life expectancy and GDP per capita only. Population age structure and dependency ratios are not included.
+- GDP per capita is measured in current US dollars, so inflation and exchange-rate changes affect year-to-year comparisons.
+
+Score index is an exploratory classroom measure, not an official ranking. Population score rewards growth closer to the selected-year median; this assumption is debatable and should be discussed.
+Statistical tests use country-level observations and may violate independence assumptions.
